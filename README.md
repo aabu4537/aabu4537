@@ -23,7 +23,6 @@ class AlamBushara:
 
     philosophy = (
         "Build innovative systems that transform data into decisions."
-
     )
 ```
 
