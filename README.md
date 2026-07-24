@@ -42,9 +42,10 @@ My favorite problems are the ones where software closes the gap between **an ide
 ### ⚽ Raumdeuter
 **World Cup 2026 Prediction Engine**
 
-- 🏆 Custom Elo model trained on **47,000+** international matches
-- 🎲 **10,000** Monte Carlo tournament simulations in **<2s**
-- 📊 Possession-adjusted defensive model built from StatsBomb data
+- 🧮 Dixon-Coles adjusted Poisson engine with a tunable on/off-ball α blend
+- 🎯 Exact analytical bracket solver — deterministic championship odds, no Monte Carlo
+- 📊 Validated on real StatsBomb 2022 World Cup data via a tested Python ETL pipeline
+- ✅ 0.184 Brier vs. 0.25 baseline across 6 pre-committed 2026 predictions
 
 🔗 **Live Demo:** https://raumdeuter.vercel.app/
 
