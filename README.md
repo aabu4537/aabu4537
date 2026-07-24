@@ -1,34 +1,95 @@
-## Hi there 👋
+# Hey, I'm Alam 👋
 
-## Alam Bushara
+```python
+class AlamBushara:
+    role = "Quality Data Engineer @ Boeing Defense"
+    education = "B.S. Computer Science, CU Boulder '25"
+    previous = ["NSA", "SB Energy"]
 
-Quality Data Engineer at Boeing Defense, Space & Security. I build data pipelines and AI workflows for defense manufacturing programs.
+    interests = [
+        "Distributed Systems",
+        "AI",
+        "Data Engineering",
+        "Backend Development",
+        "Defense Tech",
+        "Applied Machine Learning"
+    ]
 
-CU Boulder CS '25. Previously NSA and SB Energy.
+    currently_building = [
+        "Raumdeuter ⚽",
+        "Industrial AI",
+        "Manufacturing Data Platforms"
+    ]
 
-I'm interested in the gap between a good idea and a fielded capability, and in systems that make that gap smaller. Most of what I build outside work is some version of that problem: taking messy operational data and turning it into something a person can actually decide with.
+    philosophy = (
+        "Build software that turns messy data into better decisions."
+    )
+```
+
+I'm a software engineer focused on **backend systems, data engineering, and AI**.
+
+At **Boeing Defense**, I build data pipelines, operational applications, and AI workflows with **Palantir Foundry** to support advanced defense manufacturing.
+
+Previously I built software at **NSA** and **SB Energy**, ranging from RF signal analysis tools to large-scale analytics pipelines.
+
+My favorite problems are the ones where software closes the gap between **an idea and a deployed capability**.
 
 ---
 
-### What I'm working on
+## 🚀 Featured Projects
 
-**[Raumdeuter](https://github.com/alambushara/raumdeuter)** — World Cup 2026 match predictor
-Custom Elo engine trained on 47K+ international matches, correcting for the rating inflation in standard implementations. FastAPI backend running 10K-simulation Monte Carlo tournaments in under two seconds, with a possession-adjusted defensive metric built from StatsBomb tracking data.
-`Python` `FastAPI` `PostgreSQL` `Redis` `Next.js`
+### ⚽ Raumdeuter
+**World Cup 2026 Prediction Engine**
 
-**[Manifold](https://github.com/alambushara/manifold)** — Industrial telemetry platform
-Ingestion and analysis for manufacturing sensor data.
-`Python` `PostgreSQL`
+- 🏆 Custom Elo model trained on **47,000+** international matches
+- 🎲 **10,000** Monte Carlo tournament simulations in **<2s**
+- 📊 Possession-adjusted defensive model built from StatsBomb data
 
----
+**Tech**
 
-### Tools
-
-**Data** Palantir Foundry, Foundry AIP, SQL, Pandas, scikit-learn, XGBoost
-**Backend** Python, FastAPI, PostgreSQL, Redis, SQLAlchemy
-**Frontend** TypeScript, Next.js, React
-**Infra** Docker, Git, Linux, CI/CD
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Postgres](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js)
 
 ---
 
-alam.bushara@gmail.com · [LinkedIn](https://www.linkedin.com/in/alambushara)
+### 🏭 Manifold
+Industrial telemetry platform for ingesting and analyzing manufacturing sensor data.
+
+Turning production telemetry into actionable operational insights.
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+
+### Backend
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js)
+
+### Data & AI
+![Palantir](https://img.shields.io/badge/-Palantir_Foundry-101113?style=flat)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas)
+![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat&logo=scikitlearn)
+![XGBoost](https://img.shields.io/badge/-XGBoost-AA0000?style=flat)
+
+---
+
+## 📫 Connect
+
+- 💼 LinkedIn: https://linkedin.com/in/alambushara
+- 📧 alam.bushara@gmail.com
