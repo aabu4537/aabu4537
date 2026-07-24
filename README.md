@@ -1,4 +1,4 @@
-# Hey, I'm Alam 👋
+# Hey, I'm Alam Bushara 👋
 
 ```python
 class AlamBushara:
