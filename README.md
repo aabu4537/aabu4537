@@ -7,22 +7,23 @@ class AlamBushara:
     previous = ["NSA", "SB Energy"]
 
     interests = [
-        "Distributed Systems",
-        "AI",
         "Data Engineering",
-        "Backend Development",
-        "Defense Tech",
+        "Full-stack Development"
+        "Artificial Intelligence",
+        "Distributed Systems",
+        "Defense Technology",
         "Applied Machine Learning"
     ]
 
+
     currently_building = [
         "Raumdeuter ⚽",
-        "Industrial AI",
         "Manufacturing Data Platforms"
     ]
 
     philosophy = (
-        "Build software that turns messy data into better decisions."
+        "Build innovative systems that transform data into decisions."
+
     )
 ```
 
@@ -38,7 +39,7 @@ My favorite problems are the ones where software closes the gap between **an ide
 
 ## 🚀 Featured Projects
 
-### ⚽ Raumdeuter
+### ⚽ Raumdeuter : https://raumdeuter.vercel.app/
 **World Cup 2026 Prediction Engine**
 
 - 🏆 Custom Elo model trained on **47,000+** international matches
