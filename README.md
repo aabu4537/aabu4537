@@ -76,7 +76,7 @@ A full stack social media application focused on helping users discover events a
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
-🔗 **Live Demo:** https://buzzin-caffeine-social.vercel.app/profile
+🔗 **Live Demo:** https://buzzin-caffeine-social.vercel.app/
 
 ---
 
