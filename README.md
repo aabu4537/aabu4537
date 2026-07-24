@@ -18,6 +18,7 @@ class AlamBushara:
 
     currently_building = [
         "Raumdeuter ⚽",
+        "Buzzin🐝"
         "Manufacturing Data Platforms"
     ]
 
@@ -55,6 +56,28 @@ My favorite problems are the ones where software closes the gap between **an ide
 
 ---
 
+### ☕ Buzzin
+**Location-Based Social Platform**
+
+A full stack social media application focused on helping users discover events and connect with nearby friends. Features real-time messaging, friend relationships, location-aware discovery, AI-powered recommendations, privacy controls, and a modern responsive interface.
+
+**Highlights**
+- 📍 Location-based event and friend discovery
+- 💬 Real-time messaging and social interactions
+- 🔒 Granular privacy controls and authentication
+- 🤖 AI-powered recommendations and engagement features
+
+**Tech**
+
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+
+🔗 **Live Demo:** https://buzzin-caffeine-social.vercel.app/profile
+
+---
+
 ## 🛠 Tech Stack
 
 ### Languages
@@ -81,6 +104,7 @@ My favorite problems are the ones where software closes the gap between **an ide
 ![XGBoost](https://img.shields.io/badge/-XGBoost-AA0000?style=flat)
 
 ---
+
 
 ## 📫 Connect
 
