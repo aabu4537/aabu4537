@@ -1,16 +1,34 @@
 ## Hi there 👋
 
-<!--
-**aabu4537/aabu4537** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Alam Bushara
 
-Here are some ideas to get you started:
+Quality Data Engineer at Boeing Defense, Space & Security. I build data pipelines and AI workflows for defense manufacturing programs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+CU Boulder CS '25. Previously NSA and SB Energy.
+
+I'm interested in the gap between a good idea and a fielded capability, and in systems that make that gap smaller. Most of what I build outside work is some version of that problem: taking messy operational data and turning it into something a person can actually decide with.
+
+---
+
+### What I'm working on
+
+**[Raumdeuter](https://github.com/alambushara/raumdeuter)** — World Cup 2026 match predictor
+Custom Elo engine trained on 47K+ international matches, correcting for the rating inflation in standard implementations. FastAPI backend running 10K-simulation Monte Carlo tournaments in under two seconds, with a possession-adjusted defensive metric built from StatsBomb tracking data.
+`Python` `FastAPI` `PostgreSQL` `Redis` `Next.js`
+
+**[Manifold](https://github.com/alambushara/manifold)** — Industrial telemetry platform
+Ingestion and analysis for manufacturing sensor data.
+`Python` `PostgreSQL`
+
+---
+
+### Tools
+
+**Data** Palantir Foundry, Foundry AIP, SQL, Pandas, scikit-learn, XGBoost
+**Backend** Python, FastAPI, PostgreSQL, Redis, SQLAlchemy
+**Frontend** TypeScript, Next.js, React
+**Infra** Docker, Git, Linux, CI/CD
+
+---
+
+alam.bushara@gmail.com · [LinkedIn](https://www.linkedin.com/in/alambushara)
