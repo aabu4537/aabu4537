@@ -55,13 +55,6 @@ My favorite problems are the ones where software closes the gap between **an ide
 
 ---
 
-### 🏭 Manifold
-Industrial telemetry platform for ingesting and analyzing manufacturing sensor data.
-
-Turning production telemetry into actionable operational insights.
-
----
-
 ## 🛠 Tech Stack
 
 ### Languages
